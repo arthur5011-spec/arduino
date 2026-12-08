@@ -1,0 +1,25 @@
+# Ambiente virtual Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Modelos grandes baixados (MediaPipe e OpenCV ONNX)
+*.task
+*.onnx
+
+# Imagem de rosto capturada em tempo de execucao
+cofre/rosto_original.jpg
+
+# Artefatos de compilacao do Arduino
+build/
+*.hex
+*.elf
+*.bin
+
+# Editor e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
